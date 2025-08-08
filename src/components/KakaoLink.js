@@ -29,7 +29,7 @@ const KakaoLink = (props) => {
 
   useEffect(() => {
     // 사용할 앱의 JavaScript 키를 설정해 주세요.
-    window.Kakao.init("489dbeb67b94a59271063a2ed30139ff");
+    window.Kakao.init("b0c662187208687a55f74cb1339ca2a8");
   }, []);
 
   const [text, setText] = useState("");
